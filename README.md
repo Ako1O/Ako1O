@@ -6,10 +6,10 @@ CS student based in Budapest, transitioning into cybersecurity with a focus on p
 
 ## What I'm working on
 
-- 🔐 Building a pentesting portfolio — practical projects, not just theory
-- 📚 Studying for CompTIA Security+
-- 🌐 Learning web security through hands-on labs (OWASP Top 10)
-- 💻 Getting deeper into networking and how things actually break
+- Building a pentesting portfolio — practical projects, not just theory
+- Studying for CompTIA Security+
+- Learning web security through hands-on labs (OWASP Top 10)
+- Getting deeper into networking and how things actually break
 
 ---
 
