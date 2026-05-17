@@ -24,38 +24,6 @@ CS student based in Budapest, transitioning into cybersecurity with a focus on p
 
 ---
 
-## Projects
-
-| Project | What it is |
-|---|---|
-| [sec-file-type-detector](https://github.com/Ako1O/sec-file-type-detector) | Security-focused file type detection tool |
-| [WPII-task-tracker](https://github.com/Ako1O/WPII-task-tracker) | Full stack task tracker — Node.js, Express, vanilla JS |
-
----
-
-## Currently learning
-
-```
-Penetration Testing
-├── Web security (OWASP Top 10)
-├── Network fundamentals
-├── Burp Suite & nmap
-└── CTF practice labs
-
-Certifications
-└── CompTIA Security+ (in progress)
-```
-
----
-
-## Goals
-
-- Land a pentesting role abroad (EU tech hub)
-- Build a portfolio that speaks for itself
-- High performance in everything — technical skills, physical health, financial independence
-
----
-
 ## Get in touch
 
 [![GitHub](https://img.shields.io/badge/GitHub-Ako1O-181717?style=flat&logo=github)](https://github.com/Ako1O)
